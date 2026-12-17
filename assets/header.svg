@@ -1,66 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="1" stop-color="#111a2e"/>
+      <stop offset="0" stop-color="#090e1a"/>
+      <stop offset="1" stop-color="#0f1729"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#3ee6dc"/>
       <stop offset="1" stop-color="#8b7cf6"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.55">
-      <stop offset="0" stop-color="#3ee6dc" stop-opacity="0.16"/>
-      <stop offset="1" stop-color="#3ee6dc" stop-opacity="0"/>
-    </radialGradient>
+    <radialGradient id="b1"><stop offset="0" stop-color="#3ee6dc" stop-opacity="0.28"/><stop offset="1" stop-color="#3ee6dc" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b2"><stop offset="0" stop-color="#8b7cf6" stop-opacity="0.28"/><stop offset="1" stop-color="#8b7cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b3"><stop offset="0" stop-color="#f778ba" stop-opacity="0.16"/><stop offset="1" stop-color="#f778ba" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="20"/></clipPath>
+    <clipPath id="typing">
+      <rect x="90" y="214" height="50" width="0">
+        <animate attributeName="width" dur="8s" repeatCount="indefinite"
+          keyTimes="0;0.38;0.88;1" values="0;585;585;0"/>
+      </rect>
+    </clipPath>
     <style>
       text { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; }
-      .name { font-size: 60px; font-weight: 700; fill: #f0f6fc; }
-      .role { font-size: 21px; fill: #8b949e; letter-spacing: 1.5px; }
-      .line { font-size: 29px; font-weight: 600; opacity: 0; }
-      .l1 { animation: cycle 9s infinite 0s; }
-      .l2 { animation: cycle 9s infinite 3s; }
-      .l3 { animation: cycle 9s infinite 6s; }
-      @keyframes cycle {
-        0% { opacity: 0; transform: translateY(12px); }
-        6%, 28% { opacity: 1; transform: translateY(0); }
-        34%, 100% { opacity: 0; transform: translateY(-12px); }
-      }
-      .edge { stroke: #3ee6dc; stroke-opacity: 0.14; stroke-width: 1.2; }
-      .pulse { stroke: url(#accent); stroke-width: 2; stroke-dasharray: 6 60; animation: travel 3s linear infinite; }
-      @keyframes travel { to { stroke-dashoffset: -66; } }
+      .name { font-size: 64px; font-weight: 800; fill: #f0f6fc; letter-spacing: -1px; }
+      .role { font-size: 20px; fill: #8b949e; letter-spacing: 3px; }
+      .type { font-family: Consolas, "Courier New", monospace; font-size: 25px; fill: #3ee6dc; }
+      .edge { stroke: #3ee6dc; stroke-opacity: 0.13; stroke-width: 1.2; fill: none; }
+      .pulse { stroke: url(#accent); stroke-width: 2.4; stroke-dasharray: 8 70; fill: none; animation: travel 3s linear infinite; }
+      @keyframes travel { to { stroke-dashoffset: -78; } }
       .node { fill: #0f1726; stroke: #3ee6dc; stroke-opacity: 0.6; stroke-width: 1.5; }
       .on { animation: fire 3s ease-in-out infinite; }
       @keyframes fire { 0%, 100% { fill: #0f1726; } 50% { fill: #3ee6dc; } }
     </style>
   </defs>
 
-  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <circle cx="980" cy="90" r="260" fill="url(#b1)">
+      <animate attributeName="cx" dur="14s" repeatCount="indefinite" values="980;900;980"/>
+    </circle>
+    <circle cx="1120" cy="300" r="240" fill="url(#b2)">
+      <animate attributeName="cy" dur="12s" repeatCount="indefinite" values="300;220;300"/>
+    </circle>
+    <circle cx="200" cy="330" r="260" fill="url(#b3)">
+      <animate attributeName="cx" dur="16s" repeatCount="indefinite" values="200;320;200"/>
+    </circle>
+    <rect width="1200" height="320" fill="url(#grid)"/>
 
-  <!-- a small neural network: 3 inputs, 4 hidden, 2 outputs -->
-  <g>
-    <path class="edge" d="M840 90L960 70M840 90L960 130M840 90L960 190M840 90L960 250M840 150L960 70M840 150L960 130M840 150L960 190M840 150L960 250M840 210L960 70M840 210L960 130M840 210L960 190M840 210L960 250M960 70L1080 120M960 130L1080 120M960 190L1080 120M960 250L1080 120M960 70L1080 180M960 130L1080 180M960 190L1080 180M960 250L1080 180"/>
-    <path class="pulse" d="M840 150L960 130L1080 120" fill="none"/>
-    <path class="pulse" d="M840 90L960 190L1080 180" fill="none" style="animation-delay:1s"/>
-    <path class="pulse" d="M840 210L960 250L1080 180" fill="none" style="animation-delay:2s"/>
-    <circle class="node" cx="840" cy="90" r="11"/>
-    <circle class="node on" cx="840" cy="150" r="11"/>
-    <circle class="node" cx="840" cy="210" r="11"/>
-    <circle class="node" cx="960" cy="70" r="11"/>
-    <circle class="node on" cx="960" cy="130" r="11" style="animation-delay:0.6s"/>
-    <circle class="node" cx="960" cy="190" r="11"/>
-    <circle class="node on" cx="960" cy="250" r="11" style="animation-delay:1.8s"/>
-    <circle class="node on" cx="1080" cy="120" r="11" style="animation-delay:1.2s"/>
-    <circle class="node" cx="1080" cy="180" r="11"/>
-  </g>
+    <g transform="translate(0 10)">
+      <path class="edge" d="M850 90L970 60M850 90L970 125M850 90L970 190M850 90L970 255M850 155L970 60M850 155L970 125M850 155L970 190M850 155L970 255M850 220L970 60M850 220L970 125M850 220L970 190M850 220L970 255M970 60L1090 120M970 125L1090 120M970 190L1090 120M970 255L1090 120M970 60L1090 190M970 125L1090 190M970 190L1090 190M970 255L1090 190"/>
+      <path class="pulse" d="M850 155L970 125L1090 120"/>
+      <path class="pulse" d="M850 90L970 190L1090 190" style="animation-delay:1s"/>
+      <path class="pulse" d="M850 220L970 255L1090 190" style="animation-delay:2s"/>
+      <circle class="node" cx="850" cy="90" r="12"/>
+      <circle class="node on" cx="850" cy="155" r="12"/>
+      <circle class="node" cx="850" cy="220" r="12"/>
+      <circle class="node" cx="970" cy="60" r="12"/>
+      <circle class="node on" cx="970" cy="125" r="12" style="animation-delay:0.6s"/>
+      <circle class="node" cx="970" cy="190" r="12"/>
+      <circle class="node on" cx="970" cy="255" r="12" style="animation-delay:1.8s"/>
+      <circle class="node on" cx="1090" cy="120" r="12" style="animation-delay:1.2s"/>
+      <circle class="node" cx="1090" cy="190" r="12"/>
+    </g>
 
-  <rect x="60" y="62" width="6" height="150" rx="3" fill="url(#accent)"/>
-  <text x="90" y="120" class="name">Hassan Touayouch</text>
-  <text x="92" y="158" class="role">MACHINE LEARNING · ENGINEERING STUDENT</text>
+    <text x="92" y="92" class="role">MACHINE LEARNING · ENGINEERING STUDENT</text>
+    <text x="88" y="166" class="name">Hassan Touayouch</text>
+    <rect x="92" y="186" width="120" height="4" rx="2" fill="url(#accent)"/>
 
-  <g transform="translate(92 212)">
-    <text class="line l1" fill="url(#accent)">From raw data to deployed models.</text>
-    <text class="line l2" fill="url(#accent)">Models that are measured, not guessed.</text>
-    <text class="line l3" fill="url(#accent)">Language · Vision · Agents · MLOps</text>
+    <g clip-path="url(#typing)">
+      <text x="92" y="248" class="type">&gt; building ML systems, data to deployment</text>
+    </g>
+    <rect x="92" y="226" width="13" height="28" fill="#3ee6dc">
+      <animate attributeName="x" dur="8s" repeatCount="indefinite" keyTimes="0;0.38;0.88;1" values="92;664;664;92"/>
+      <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1"/>
+    </rect>
   </g>
 </svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <style>
+    text { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; }
+    .head { font-size: 15px; font-weight: 700; letter-spacing: 2px; }
+    .item { font-size: 19px; fill: #e6edf3; }
+  </style>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="#0d1424" stroke="#30363d"/>
+  <rect x="40" y="34" width="4" height="232" rx="2" fill="#3ee6dc" fill-opacity="0.7"/>
+  <text x="64" y="58" class="head" fill="#3ee6dc">MODELS</text>
+  <circle cx="70" cy="94" r="4" fill="#3ee6dc"/>
+  <text x="86" y="100" class="item">Python</text>
+  <circle cx="70" cy="134" r="4" fill="#3ee6dc"/>
+  <text x="86" y="140" class="item">PyTorch</text>
+  <circle cx="70" cy="174" r="4" fill="#3ee6dc"/>
+  <text x="86" y="180" class="item">scikit-learn</text>
+  <circle cx="70" cy="214" r="4" fill="#3ee6dc"/>
+  <text x="86" y="220" class="item">Hugging Face</text>
+  <circle cx="70" cy="254" r="4" fill="#3ee6dc"/>
+  <text x="86" y="260" class="item">NumPy · pandas</text>
+  <rect x="430" y="34" width="4" height="232" rx="2" fill="#a371f7" fill-opacity="0.7"/>
+  <text x="454" y="58" class="head" fill="#a371f7">SERVING &amp; APPS</text>
+  <circle cx="460" cy="94" r="4" fill="#a371f7"/>
+  <text x="476" y="100" class="item">vLLM</text>
+  <circle cx="460" cy="134" r="4" fill="#a371f7"/>
+  <text x="476" y="140" class="item">FastAPI</text>
+  <circle cx="460" cy="174" r="4" fill="#a371f7"/>
+  <text x="476" y="180" class="item">Ollama</text>
+  <circle cx="460" cy="214" r="4" fill="#a371f7"/>
+  <text x="476" y="220" class="item">FAISS</text>
+  <circle cx="460" cy="254" r="4" fill="#a371f7"/>
+  <text x="476" y="260" class="item">Streamlit</text>
+  <rect x="820" y="34" width="4" height="232" rx="2" fill="#ffa657" fill-opacity="0.7"/>
+  <text x="844" y="58" class="head" fill="#ffa657">MLOPS &amp; INFRA</text>
+  <circle cx="850" cy="94" r="4" fill="#ffa657"/>
+  <text x="866" y="100" class="item">MLflow</text>
+  <circle cx="850" cy="134" r="4" fill="#ffa657"/>
+  <text x="866" y="140" class="item">Docker</text>
+  <circle cx="850" cy="174" r="4" fill="#ffa657"/>
+  <text x="866" y="180" class="item">GitHub Actions</text>
+  <circle cx="850" cy="214" r="4" fill="#ffa657"/>
+  <text x="866" y="220" class="item">Prometheus · Grafana</text>
+  <circle cx="850" cy="254" r="4" fill="#ffa657"/>
+  <text x="866" y="260" class="item">Kaggle GPUs</text>
+</svg>

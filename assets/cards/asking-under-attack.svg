@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250">
+  <defs>
+    <radialGradient id="g" cx="1" cy="1" r="0.9">
+      <stop offset="0" stop-color="#f778ba" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#f778ba" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      text { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; }
+      .dom { font-size: 14px; font-weight: 700; letter-spacing: 1.6px; }
+      .title { font-size: 32px; font-weight: 700; fill: #f0f6fc; }
+      .desc { font-size: 19px; fill: #c9d1d9; }
+      .chip { font-size: 17px; fill: #c9d1d9; }
+      .stat { font-size: 13px; font-weight: 700; letter-spacing: 1px; }
+      .glow { animation: breathe 5s ease-in-out infinite; }
+      @keyframes breathe { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="598" height="248" rx="18" fill="#0d1424"/>
+  <rect class="glow" x="1" y="1" width="598" height="248" rx="18" fill="url(#g)"/>
+  <rect x="1" y="1" width="598" height="248" rx="18" fill="none" stroke="#f778ba" stroke-opacity="0.35"/>
+  <rect x="1" y="30" width="5" height="60" rx="2.5" fill="#f778ba"/>
+  <g transform="translate(468 112) scale(1.05)" fill="none" stroke="#f778ba" stroke-opacity="0.35"
+     stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 6l38 14v26c0 24-16 40-38 48C28 86 12 70 12 46V20z"/><path d="M34 50l12 12 22-24"/></g>
+  <text x="30" y="46" class="dom" fill="#f778ba">AGENTS &amp; SAFETY</text>
+  <rect x="439" y="26" width="131" height="28" rx="14" fill="#d29922" fill-opacity="0.14" stroke="#d29922" stroke-opacity="0.5"/>
+  <circle cx="454" cy="40" r="4" fill="#d29922"/>
+  <text x="465" y="45" class="stat" fill="#d29922">IN PROGRESS</text>
+  <text x="30" y="92" class="title">Asking Under Attack</text>
+  <text x="30" y="128" class="desc">When should an AI agent ask a human to confirm,</text>
+  <text x="30" y="153" class="desc">if an attacker can target that channel?</text>
+  <rect x="30" y="188" width="121" height="36" rx="8" fill="#161f33" stroke="#30363d"/>
+  <text x="43" y="212" class="chip">LLM agents</text>
+  <rect x="161" y="188" width="102" height="36" rx="8" fill="#161f33" stroke="#30363d"/>
+  <text x="174" y="212" class="chip">Security</text>
+  <rect x="273" y="188" width="159" height="36" rx="8" fill="#161f33" stroke="#30363d"/>
+  <text x="286" y="212" class="chip">Research paper</text>
+</svg>

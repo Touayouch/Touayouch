@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250">
+  <defs>
+    <radialGradient id="g" cx="1" cy="1" r="0.9">
+      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      text { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; }
+      .dom { font-size: 14px; font-weight: 700; letter-spacing: 1.6px; }
+      .title { font-size: 32px; font-weight: 700; fill: #f0f6fc; }
+      .desc { font-size: 19px; fill: #c9d1d9; }
+      .chip { font-size: 17px; fill: #c9d1d9; }
+      .stat { font-size: 13px; font-weight: 700; letter-spacing: 1px; }
+      .glow { animation: breathe 5s ease-in-out infinite; }
+      @keyframes breathe { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="598" height="248" rx="18" fill="#0d1424"/>
+  <rect class="glow" x="1" y="1" width="598" height="248" rx="18" fill="url(#g)"/>
+  <rect x="1" y="1" width="598" height="248" rx="18" fill="none" stroke="#58a6ff" stroke-opacity="0.35"/>
+  <rect x="1" y="30" width="5" height="60" rx="2.5" fill="#58a6ff"/>
+  <g transform="translate(468 112) scale(1.05)" fill="none" stroke="#58a6ff" stroke-opacity="0.35"
+     stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 6h40l20 20v68H22z"/><path d="M62 6v20h20M34 46h36M34 60h36M34 74h22"/></g>
+  <text x="30" y="46" class="dom" fill="#58a6ff">NLP &amp; RAG</text>
+  <rect x="456" y="26" width="114" height="28" rx="14" fill="#8b949e" fill-opacity="0.14" stroke="#8b949e" stroke-opacity="0.5"/>
+  <circle cx="471" cy="40" r="4" fill="#8b949e"/>
+  <text x="482" y="45" class="stat" fill="#8b949e">COMPLETED</text>
+  <text x="30" y="92" class="title">DocuChat RAG</text>
+  <text x="30" y="128" class="desc">Question answering over PDF and Word files,</text>
+  <text x="30" y="153" class="desc">fully local, with the sources cited.</text>
+  <rect x="30" y="188" width="74" height="36" rx="8" fill="#161f33" stroke="#30363d"/>
+  <text x="43" y="212" class="chip">FAISS</text>
+  <rect x="114" y="188" width="112" height="36" rx="8" fill="#161f33" stroke="#30363d"/>
+  <text x="127" y="212" class="chip">Reranking</text>
+  <rect x="235" y="188" width="83" height="36" rx="8" fill="#161f33" stroke="#30363d"/>
+  <text x="248" y="212" class="chip">Ollama</text>
+  <rect x="328" y="188" width="112" height="36" rx="8" fill="#161f33" stroke="#30363d"/>
+  <text x="341" y="212" class="chip">Streamlit</text>
+</svg>

@@ -1,46 +1,32 @@
-<img src="assets/header.svg" alt="Hassan Touayouch, AI engineering student. Making LLMs smaller, faster and easier to trust." width="100%">
+<img src="assets/header.svg" alt="Hassan Touayouch, machine learning engineering student." width="100%">
 
 <p align="center">
-I work on making large language models <b>smaller, faster and easier to trust</b>, on a zero budget,<br>
-and I care about measuring things honestly.
+Final-year engineering student specialised in <b>machine learning</b>.<br>
+I like taking a model all the way: from the data and the experiments to a system that runs and is measured honestly.
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/LLM%20compression-111a2e?style=for-the-badge" alt="LLM compression">
-<img src="https://img.shields.io/badge/speculative%20decoding-111a2e?style=for-the-badge&color=111a2e" alt="Speculative decoding">
-<img src="https://img.shields.io/badge/evaluation-111a2e?style=for-the-badge&color=111a2e" alt="Evaluation">
-<img src="https://img.shields.io/badge/agent%20safety-111a2e?style=for-the-badge&color=111a2e" alt="Agent safety">
-</p>
+## 🗺️ Project map
 
-## ⭐ Featured
+<img src="assets/projects.svg" alt="Map of my projects around machine learning: NLP and RAG, large language models, computer vision, agents and safety, MLOps, AutoML." width="100%">
 
-<a href="https://github.com/Touayouch/quant-fr"><img src="assets/quant-fr.svg" alt="QUANT-FR: 3 open models on Hugging Face, 2.3 times less French loss on Qwen3-4B, 64 chat users on one 16 GB T4 GPU" width="100%"></a>
+| Domain | Project | In one line | Status |
+|---|---|---|---|
+| Large language models | [**QUANT-FR**](https://github.com/Touayouch/quant-fr) | Open LLMs compressed to 4 bits and calibrated for French, [published on Hugging Face](https://huggingface.co/Hassan-touayouch) | 🟢&nbsp;public |
+| Large language models | **EAGLE-FR** | Speculative decoding drafters trained on French, to make generation faster | 🟡&nbsp;in&nbsp;progress |
+| Computer vision | **VLM Eyechart** | Eye exams of growing difficulty, to see what vision-language models lose when compressed | 🟡&nbsp;in&nbsp;progress |
+| Agents & safety | **Asking Under Attack** | When should an AI agent ask a human for confirmation, if an attacker can target that channel? *(paper)* | 🟡&nbsp;in&nbsp;progress |
+| AutoML | **Zero-shot NAS** | Training-free estimators compared on the 15,625 architectures of NATS-Bench *(internship)* | ⚪&nbsp;completed |
+| NLP & RAG | **DocuChat RAG** | Local question answering over PDF and Word files, with cited sources | ⚪&nbsp;completed |
+| MLOps | **MLOps pipeline** | Tracked training, model selection, REST API, Docker and CI retraining | ⚪&nbsp;completed |
 
-Three open models compressed with GPTQ and calibrated on French and English chat data: [Qwen3-8B](https://huggingface.co/Hassan-touayouch/QUANT-FR-Qwen3-8B) · [Qwen3-4B](https://huggingface.co/Hassan-touayouch/QUANT-FR-Qwen3-4B) · [Ministral-3-8B](https://huggingface.co/Hassan-touayouch/QUANT-FR-Ministral-3-8B). Self-hosted with Docker, an OpenAI-compatible API, Prometheus and Grafana.
-
-## 🛠️ Currently building
-
-| | Project | The question |
-|:-:|---|---|
-| 👁️ | **VLM Eyechart** | What does a vision-language model stop seeing once it is compressed? |
-| ⚡ | **EAGLE-FR** | Can drafters trained on French make open models faster in French? |
-| 🛡️ | **Asking Under Attack** | When should an AI agent ask a tired human for confirmation, if an attacker can target that channel? *(paper)* |
-
-<sub>Private for now, opening when ready.</sub>
-
-## 📚 Earlier work
-
-| Project | What it does |
-|---|---|
-| **Zero-shot NAS** *(internship)* | Compared training-free estimators on the 15,625 architectures of NATS-Bench |
-| **DocuChat RAG** | Local question answering over PDF and Word files, with cited sources |
-| **MLOps pipeline** | Tracked training, model selection, REST API, Docker and CI retraining |
+<sub>Projects in progress are private for now and open when ready.</sub>
 
 ## 🧰 Toolbox
 
 <p>
 <img src="https://img.shields.io/badge/Python-111a2e?style=for-the-badge&logo=python&logoColor=3ee6dc" alt="Python">
 <img src="https://img.shields.io/badge/PyTorch-111a2e?style=for-the-badge&logo=pytorch&logoColor=3ee6dc" alt="PyTorch">
+<img src="https://img.shields.io/badge/scikit--learn-111a2e?style=for-the-badge&logo=scikitlearn&logoColor=3ee6dc" alt="scikit-learn">
 <img src="https://img.shields.io/badge/Hugging%20Face-111a2e?style=for-the-badge&logo=huggingface&logoColor=3ee6dc" alt="Hugging Face">
 <img src="https://img.shields.io/badge/vLLM-111a2e?style=for-the-badge" alt="vLLM">
 <img src="https://img.shields.io/badge/Docker-111a2e?style=for-the-badge&logo=docker&logoColor=3ee6dc" alt="Docker">

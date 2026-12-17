@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3ee6dc"/>
+      <stop offset="1" stop-color="#8b7cf6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#3ee6dc" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#3ee6dc" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      text { font-family: "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; }
+      .name { font-size: 60px; font-weight: 700; fill: #f0f6fc; }
+      .role { font-size: 22px; fill: #8b949e; letter-spacing: 1px; }
+      .line { font-size: 30px; font-weight: 600; opacity: 0; }
+      .l1 { animation: cycle 9s infinite 0s; }
+      .l2 { animation: cycle 9s infinite 3s; }
+      .l3 { animation: cycle 9s infinite 6s; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(12px); }
+        6%, 28% { opacity: 1; transform: translateY(0); }
+        34%, 100% { opacity: 0; transform: translateY(-12px); }
+      }
+      .dot { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .bit { font-family: Consolas, "Courier New", monospace; font-size: 18px; fill: #3ee6dc; opacity: 0.18; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+
+  <g class="bit">
+    <text x="880" y="70">16 bit</text>
+    <text x="1010" y="110">→ 4 bit</text>
+    <text x="900" y="160">0110 1001</text>
+    <text x="1040" y="205">1011</text>
+    <text x="930" y="250">W4A16</text>
+  </g>
+
+  <rect x="60" y="62" width="6" height="150" rx="3" fill="url(#accent)"/>
+  <text x="90" y="120" class="name">Hassan Touayouch</text>
+  <text x="92" y="158" class="role">AI ENGINEERING STUDENT · FRANCE</text>
+
+  <g transform="translate(92 212)">
+    <text class="line l1" fill="url(#accent)">Making LLMs smaller.</text>
+    <text class="line l2" fill="url(#accent)">Making LLMs faster.</text>
+    <text class="line l3" fill="url(#accent)">Making LLMs easier to trust.</text>
+  </g>
+
+  <circle class="dot" cx="1140" cy="40" r="6" fill="#3ee6dc"/>
+</svg>

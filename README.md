@@ -1,10 +1,10 @@
 ## Hassan Touayouch
 
-AI engineering student, final year. I work on making language models cheaper and faster to run without losing what matters: quantization, speculative decoding, retrieval, and the safety of LLM agents.
+AI engineering student, final year. I build machine learning systems end to end, from data and training to evaluation and deployment, across natural language processing, large language models, computer vision and AI agents.
 
-Each project comes with its measurements, its raw results and the scripts that produce them, and is compared with public baselines on the same inputs.
+I care about results that can be checked: each project documents its method, compares itself with existing approaches, and keeps the code and data needed to reproduce it.
 
-### Selected work
+### Selected projects
 
 | Project | Description | Release |
 |---|---|---|
